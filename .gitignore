@@ -1,0 +1,4 @@
+node_modules
+.next
+.env*
+DEMO_AND_POST.md
