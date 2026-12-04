@@ -5,8 +5,8 @@ export const profile = {
   city: "Tehran, Iran",
   email: "setarehmassomi@gmail.com",
   linkedin: "", // paste your LinkedIn profile URL
-  github: "",   // paste your GitHub profile URL
-  repo: "",     // paste this portfolio's GitHub repo URL
+  github: "https://github.com/setarehmassomi",   // paste your GitHub profile URL
+  repo: "https://github.com/setarehmassomi/setareh-portfolio",     // paste this portfolio's GitHub repo URL
   words: ["discover problems", "write sharp PRDs", "align teams", "build with AI", "ship and measure"],
 };
 
